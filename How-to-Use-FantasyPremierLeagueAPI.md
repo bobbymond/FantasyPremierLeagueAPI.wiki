@@ -10,8 +10,8 @@
 ### Getting started with the API
 
 * There are actually two APIs:
- 1. FantasyPremierLeagueApi (to access data from http://fantasy.premierleague.com/)
- 1. FantasyScoutApi (to access player availability/selection data from http://www.fantasyfootballscout.co.uk/)
+ 1. Api.FantasyPremierLeagueApi (to access data from http://fantasy.premierleague.com/)
+ 1. Api.FantasyScoutApi (to access player availability/selection data from http://www.fantasyfootballscout.co.uk/)
 * All API methods are accessed via FantasyPremierLeagueApi.Api.FantasyPremierLeagueApi or FantasyPremierLeagueApi.Api.FantasyScoutApi
 * The FantasyPremierLeagueApi constructor requires username and password and optional ILogger object (defaults to outputting to console)
 * All API methods are public members of FantasyPremierLeagueApi.Api.FantasyPremierLeagueApi
