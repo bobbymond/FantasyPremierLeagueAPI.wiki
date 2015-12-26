@@ -2,7 +2,7 @@ Use this API to access data from http://fantasy.premierleague.com/.
 
 ## Constructor
  * `FantasyPremierLeagueApi(string username, string password)`
- * Params: username and password for http://fantasy.premierleague.com/
+   * Params: username and password for http://fantasy.premierleague.com/
 
 ## Methods
 
