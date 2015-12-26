@@ -12,4 +12,4 @@
 * All methods are accessed via one of two APIs:
  1. [Api.FantasyPremierLeagueApi](Api.FantasyPremierLeagueApi-v1.0) (to access data from http://fantasy.premierleague.com/.  Requires username and password)
  1. [Api.FantasyScoutApi](Api.FantasyScoutApi-v1.0) (to access player availability/selection data from http://www.fantasyfootballscout.co.uk/)
-* The FantasyPremierLeagueApi.Model namespace/project contains all model classes
+* The FantasyPremierLeagueApi.Model namespace contains all model classes
