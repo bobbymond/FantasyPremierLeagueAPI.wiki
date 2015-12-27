@@ -6,5 +6,5 @@ FantasyPremierLeagueAPI is an unofficial c# library allowing convenient access t
 * [NuGet Package](https://www.nuget.org/packages/FantasyPremierLeagueApi.Api/)
 * [How to use FantasyPremierLeagueAPI](How-to-Use-FantasyPremierLeagueAPI)
 * API Guides:
-  * Api.FantasyPremierLeagueApi-v1.0
-  * Api.FantasyScoutApi-v1.0
+  * [Api.FantasyPremierLeagueApi-v1.0]
+  * [Api.FantasyScoutApi-v1.0]
